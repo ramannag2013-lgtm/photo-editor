@@ -1,0 +1,6 @@
+{
+  "name": "Clearframe",
+  "description": "A modern photo editor for applying filters, adjusting light and color, cropping, rotating, adding text and stickers, and exporting high-resolution images.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
